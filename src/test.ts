@@ -34,4 +34,16 @@ const recipeResponse = controller.getRecipesPhaseMatch({ phase: "luteal" });
 console.log(`Status: ${recipeResponse.statusCode}`);
 console.log(`Response Body:\n${JSON.stringify(recipeResponse.body, null, 2)}`);
 
+// Test 6: GET /api/v1/recipes/phase-match (Fallback - no query parameters)
+console.log('\nTesting: GET /api/v1/recipes/phase-match (No query params - Fallback test)');
+const recipeFallbackResponse = controller.getRecipesPhaseMatch({});
+console.log(`Status: ${recipeFallbackResponse.statusCode}`);
+console.log(`Response Body:\n${JSON.stringify(recipeFallbackResponse.body, null, 2)}`);
+
+// Test 7: POST /api/v1/meals/scan (Empty body validation)
+console.log('\nTesting: POST /api/v1/meals/scan (Empty body test)');
+const scanEmptyResponse = controller.scanMeal({});
+console.log(`Status: ${scanEmptyResponse.statusCode}`);
+console.log(`Response Body:\n${JSON.stringify(scanEmptyResponse.body, null, 2)}`);
+
 console.log('\n--- ALL TESTS COMPLETED SUCCESSFULLY ---');
