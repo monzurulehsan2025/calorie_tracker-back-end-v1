@@ -1,0 +1,11 @@
+{
+  "name": "cycle-sync-mock-backend",
+  "version": "1.0.0",
+  "description": "Mock cycle sync backend server using Node 24 native TypeScript support",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --experimental-strip-types src/main.ts",
+    "start:dev": "node --experimental-strip-types --watch src/main.ts"
+  }
+}
