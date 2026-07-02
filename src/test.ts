@@ -34,4 +34,10 @@ const recipeResponse = controller.getRecipesPhaseMatch({ phase: "luteal" });
 console.log(`Status: ${recipeResponse.statusCode}`);
 console.log(`Response Body:\n${JSON.stringify(recipeResponse.body, null, 2)}`);
 
+// Test 6: GET /api/v1/recommendations/daily (Fallback - no query parameters)
+console.log('\nTesting: GET /api/v1/recommendations/daily (No query params - Fallback test)');
+const recFallbackResponse = controller.getDailyRecommendations({});
+console.log(`Status: ${recFallbackResponse.statusCode}`);
+console.log(`Response Body:\n${JSON.stringify(recFallbackResponse.body, null, 2)}`);
+
 console.log('\n--- ALL TESTS COMPLETED SUCCESSFULLY ---');
